@@ -1,0 +1,6 @@
+{
+  "name": "NUBLIX AI STUDIO",
+  "description": "All-in-one prompt-based AI creative editing platform for images, video, audio, motion graphics, and graphic design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

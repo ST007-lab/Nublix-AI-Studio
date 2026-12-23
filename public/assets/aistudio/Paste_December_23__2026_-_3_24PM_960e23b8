@@ -1,0 +1,1371 @@
+# MASTER BUILD PROMPT
+# NUBLIX AI STUDIO
+## The All-in-One Prompt-Based AI Creative Platform
+
+Build a complete, modern, professional, AI-powered creative editing web application called **NUBLIX AI STUDIO**.
+
+Tagline:
+
+**"Your Imagination. One Prompt. Unlimited Creativity."**
+
+The application must be designed as a global SaaS creative platform where users upload images, videos, audio files or mixed media and describe what they want to create or change using natural language.
+
+The AI must interpret their instructions, generate an editing plan, execute supported editing operations and deliver real editable creative output.
+
+This must NOT be a simple AI chatbot, static website, landing page or visual prototype.
+
+Build an actual application with a functional frontend, editing architecture, media management, AI integrations, preview system, project persistence and export functionality.
+
+---
+
+# 1. PRODUCT VISION
+
+NUBLIX AI STUDIO is a unified conversational creative editing platform.
+
+Traditional editing software requires users to learn complicated timelines, effects panels, keyframes, transitions and professional tools.
+
+NUBLIX changes this experience.
+
+Users should simply:
+
+1. Upload their media.
+2. Describe the result they want.
+3. Let AI understand the instructions.
+4. Let the editing engine perform the requested operations.
+5. Preview the result.
+6. Refine the result using additional prompts.
+7. Export the finished creation.
+
+The platform should support:
+
+- Image editing.
+- Video editing.
+- Audio editing.
+- Motion graphics.
+- Animation.
+- Visual effects.
+- Graphic design.
+- Mixed-media projects.
+- AI-generated visual assets.
+- Conversational editing.
+
+The central product philosophy:
+
+**THE USER DESCRIBES THE EDIT. THE AI DOES THE WORK.**
+
+---
+
+# 2. BRAND IDENTITY
+
+Product name: NUBLIX AI STUDIO
+
+Brand:
+NUBLIX TECH
+
+Tagline:
+Your Imagination. One Prompt. Unlimited Creativity.
+
+Visual identity:
+
+- Premium creative technology brand.
+- Deep black and dark navy backgrounds.
+- Electric blue primary accent.
+- White typography.
+- Subtle blue gradients.
+- Professional visual hierarchy.
+- Smooth micro-interactions.
+- Modern creative software aesthetic.
+
+Design references:
+Professional creative applications, premium SaaS dashboards and modern AI workspaces.
+
+Avoid:
+- Generic AI landing page templates.
+- Excessive neon effects.
+- Excessive glassmorphism.
+- Childish illustrations.
+- Overcrowded layouts.
+- Unnecessary decorative elements.
+
+Use consistent Lucide icons.
+
+---
+
+# 3. APPLICATION ARCHITECTURE
+
+Create a modular application with these primary sections:
+
+1. Home Dashboard
+2. AI Creative Workspace
+3. AI Video Editor
+4. AI Image Editor
+5. AI Audio Editor
+6. Motion Graphics Studio
+7. AI Design Studio
+8. My Projects
+9. Media Library
+10. Templates
+11. Export Centre
+12. Settings
+
+Use a collapsible left navigation sidebar.
+
+The main workspace should be responsive, with desktop-first editing functionality and mobile-friendly navigation and project viewing.
+
+Build reusable components and maintain a clean codebase.
+
+Suggested structure:
+
+- components/
+- pages/
+- editor/
+- timeline/
+- media/
+- ai/
+- services/
+- integrations/
+- rendering/
+- projects/
+- hooks/
+- utils/
+- types/
+
+Do not put the entire application into one oversized component.
+
+---
+
+# 4. HOME DASHBOARD
+
+Build a professional dashboard.
+
+Include:
+
+- Welcome section.
+- New Project.
+- Upload Media.
+- Recent Projects.
+- Project thumbnails.
+- Last edited projects.
+- Creative templates.
+- Available AI tools.
+- Media library shortcuts.
+- Recent exports.
+- Usage information.
+
+Provide quick-start project types:
+
+- Video Project.
+- Image Project.
+- Audio Project.
+- Motion Graphics.
+- Social Media Design.
+- Mixed-Media Project.
+
+Each project should have:
+
+- Project name.
+- Thumbnail.
+- Project type.
+- Creation date.
+- Last modified date.
+- Editing status.
+- Export status.
+
+Include search and filtering.
+
+---
+
+# 5. UNIFIED MEDIA UPLOAD SYSTEM
+
+This is one of the most important parts.
+
+Build a universal media uploader.
+
+Allow users to upload:
+
+IMAGES:
+- JPG
+- JPEG
+- PNG
+- WebP
+- SVG where safe and supported
+- Other supported image formats
+
+VIDEOS:
+- MP4
+- MOV
+- WebM
+- Other supported video formats
+
+AUDIO:
+- MP3
+- WAV
+- AAC
+- Other supported audio formats
+
+Support:
+
+- Single uploads.
+- Multiple uploads.
+- Drag and drop.
+- Mixed image and video uploads.
+- Upload progress.
+- File validation.
+- File-size validation.
+- Media thumbnails.
+- File previews.
+- Remove and replace.
+- Media organisation.
+
+Automatically identify the media type.
+
+When a user uploads a video, provide video editing options.
+
+When a user uploads an image, provide image editing options.
+
+When a user uploads multiple types of media, allow them to create a mixed-media project.
+
+Preserve original uploaded assets.
+
+Do not overwrite original files during editing.
+
+---
+
+# 6. THE AI CREATIVE ASSISTANT
+
+The AI assistant is the heart of the entire platform.
+
+Build a conversational editing interface.
+
+Provide a large prompt input:
+
+"Describe what you want to create or edit..."
+
+The user should be able to write natural-language instructions.
+
+Example instructions:
+
+- Make this video cinematic.
+- Add animated 3D titles.
+- Create a professional advertisement.
+- Remove the background from this image.
+- Make this photo look premium.
+- Add smooth transitions.
+- Add motion graphics.
+- Create a futuristic animation.
+- Improve the lighting.
+- Add dramatic background music.
+- Make the image brighter.
+- Turn this image into a video.
+- Create a promotional video using these images.
+- Make the video suitable for Instagram Reels.
+- Add animated captions.
+- Apply a professional colour grade.
+
+The assistant should understand the current project and its existing editing history.
+
+## Conversational editing
+
+Support continuous editing.
+
+Example:
+
+User:
+"Make this video cinematic."
+
+AI:
+Creates an editing plan and performs supported operations.
+
+User:
+"Add animated blue 3D titles."
+
+AI:
+Adds the requested title animation.
+
+User:
+"Make the transitions smoother."
+
+AI:
+Adjusts existing transitions.
+
+User:
+"Reduce the music volume."
+
+AI:
+Changes the music volume.
+
+User:
+"Make the ending more dramatic."
+
+AI:
+Modifies the ending.
+
+The assistant must preserve project context.
+
+Provide:
+- Prompt history.
+- Follow-up prompts.
+- Undo.
+- Redo.
+- Version restoration.
+- Operation removal.
+- Operation modification.
+- Editing status.
+- Processing progress.
+
+Never claim an operation was completed unless it actually executed successfully.
+
+---
+
+# 7. AI EDITING ORCHESTRATION ENGINE
+
+Build a central AI orchestration system.
+
+This system interprets instructions and coordinates the different editing engines.
+
+Workflow:
+
+STEP 1:
+Receive user instructions and identify the uploaded media.
+
+STEP 2:
+Understand the desired output.
+
+STEP 3:
+Analyse available media using appropriate supported models and tools.
+
+STEP 4:
+Generate a structured editing plan.
+
+STEP 5:
+Identify the required editing operations.
+
+STEP 6:
+Validate whether the required operations and integrations are available.
+
+STEP 7:
+Execute the supported operations.
+
+STEP 8:
+Combine the results into the active project.
+
+STEP 9:
+Generate an updated preview.
+
+STEP 10:
+Allow the user to refine the result.
+
+STEP 11:
+Render and export the final output.
+
+Use structured JSON for editing plans.
+
+Example:
+
+{
+  "project_type": "video",
+  "style": "cinematic",
+  "operations": [
+    {
+      "id": "op_001",
+      "type": "color_grade",
+      "parameters": {
+        "style": "cinematic_blue"
+      }
+    },
+    {
+      "id": "op_002",
+      "type": "animated_title",
+      "parameters": {
+        "animation": "3d_reveal"
+      }
+    },
+    {
+      "id": "op_003",
+      "type": "transition",
+      "parameters": {
+        "style": "smooth"
+      }
+    }
+  ]
+}
+
+Create a validated schema with:
+- Operation ID.
+- Operation type.
+- Target asset.
+- Parameters.
+- Start and end times where relevant.
+- Dependencies.
+- Execution status.
+- Error information.
+- Reversibility information.
+
+Do not use hardcoded mock operations as a substitute for real editing.
+
+If a requested operation is unavailable, tell the user and offer a supported alternative.
+
+---
+
+# 8. AI VIDEO EDITOR
+
+Build a professional video editing workspace.
+
+## Video editing capabilities
+
+Basic editing:
+- Trim.
+- Split.
+- Merge.
+- Crop.
+- Resize.
+- Rotate.
+- Speed adjustment.
+- Reverse where supported.
+- Aspect ratio changes.
+- Clip positioning.
+- Audio synchronisation.
+
+Advanced editing:
+- Cinematic effects.
+- Colour grading.
+- Dynamic zoom.
+- Camera movement simulation.
+- Motion blur.
+- Film grain.
+- Glow.
+- Vignette.
+- Light leaks.
+- Glitch effects.
+- Background replacement where supported.
+- Object removal where supported.
+- Scene transitions.
+- Animated overlays.
+- Text animations.
+- Sound design.
+
+## Prompt-based video editing
+
+Example:
+
+"Transform this raw footage into a cinematic advertisement. Add dramatic opening text, smooth transitions, dynamic zoom, motion graphics, sound effects and professional colour grading."
+
+The AI should generate an editing plan and apply the available operations.
+
+## Video scene analysis
+
+Where supported, analyse:
+
+- Scene changes.
+- Main subjects.
+- Important visual moments.
+- Camera movement.
+- Scene duration.
+- Audio segments.
+- Potential editing opportunities.
+
+Allow users to request scene-specific edits.
+
+Examples:
+
+"Add a title at the beginning."
+
+"Make the second scene slower."
+
+"Add a zoom effect when the product appears."
+
+"Remove the ending scene."
+
+"Add a transition between the first and second clips."
+
+## Video preview
+
+Build a video preview player with:
+
+- Play.
+- Pause.
+- Seek.
+- Fullscreen.
+- Timeline navigation.
+- Current timestamp.
+- Preview quality settings.
+
+---
+
+# 9. PROFESSIONAL MULTITRACK VIDEO TIMELINE
+
+Build an actual editable timeline.
+
+Track types:
+
+1. Main video.
+2. Additional video.
+3. Images.
+4. Overlays.
+5. Text.
+6. Motion graphics.
+7. Background music.
+8. Sound effects.
+9. Voiceover.
+
+Timeline features:
+
+- Drag and drop clips.
+- Trim clips.
+- Split clips.
+- Move clips.
+- Delete clips.
+- Change clip duration.
+- Track visibility.
+- Track locking.
+- Audio volume.
+- Keyframe support.
+- Timeline zoom.
+- Playhead.
+- Undo.
+- Redo.
+
+The timeline must be connected to real project data.
+
+The AI should be able to create and modify timeline operations through prompts.
+
+Example:
+
+"Move the logo animation to the final five seconds."
+
+The timeline must reflect that change.
+
+---
+
+# 10. AI IMAGE EDITOR
+
+Image editing is equally important as video editing.
+
+Do not treat it as a secondary feature.
+
+Build a complete image editing workspace.
+
+## Prompt-based image editing
+
+Users upload images and describe changes.
+
+Example prompts:
+
+"Replace the background with a futuristic city at night."
+
+"Make this photograph cinematic."
+
+"Remove the unwanted object."
+
+"Improve the lighting and shadows."
+
+"Turn this into premium product photography."
+
+"Create a professional advertisement using this image."
+
+"Add realistic depth and lighting."
+
+"Change the background but preserve the main subject."
+
+"Add stylish 3D typography."
+
+"Expand the image to 16:9 without losing the main subject."
+
+## Image editing tools
+
+- Background removal.
+- Background replacement.
+- Object removal.
+- Object addition.
+- Image expansion.
+- Image enhancement.
+- Colour correction.
+- Lighting adjustment.
+- Retouching.
+- Cropping.
+- Resizing.
+- Filters.
+- Layering.
+- Text overlays.
+- Graphic overlays.
+- Image compositing.
+- Sharpening.
+- Blur.
+- Colour grading.
+
+Use an actual image-editing or image-generation model for generative transformations.
+
+Preserve the original uploaded image.
+
+Support:
+- Before and after.
+- Version history.
+- Undo.
+- Redo.
+- Multiple variations.
+- Editable layers where supported.
+- Export.
+
+Do not pretend that a prompt was applied if the actual image has not changed.
+
+---
+
+# 11. IMAGE-TO-VIDEO AND VIDEO-TO-IMAGE WORKFLOWS
+
+Create cross-media capabilities.
+
+Image-to-video:
+- Animate still images.
+- Add camera movement.
+- Add motion effects.
+- Generate animated backgrounds.
+- Create image-based promotional videos.
+
+Video-to-image:
+- Extract video frames.
+- Save selected frames.
+- Generate thumbnails.
+- Create promotional stills from video footage.
+- Export frames for further editing.
+
+Allow the AI assistant to connect these workflows.
+
+Example:
+
+"Animate this photograph with a slow cinematic camera movement and add it to the beginning of my video."
+
+Only use actual generative media integrations for generated motion.
+
+Do not represent a static zoom effect as AI-generated motion.
+
+---
+
+# 12. MOTION GRAPHICS STUDIO
+
+Build a dedicated motion graphics module.
+
+Features:
+
+- Kinetic typography.
+- Animated titles.
+- 2D animations.
+- 3D-style typography.
+- Logo reveals.
+- Lower thirds.
+- Animated shapes.
+- Particle effects.
+- Animated backgrounds.
+- Infographic animations.
+- Intro animations.
+- Outro animations.
+- Keyframe animations.
+- Motion presets.
+- Custom animation timing.
+
+Prompt examples:
+
+"Create a futuristic blue 3D title that enters from the right, rotates and settles in the centre."
+
+"Create a particle-based logo reveal."
+
+"Add energetic kinetic typography."
+
+"Create a professional animated lower third."
+
+Support:
+- Preview.
+- Timeline integration.
+- Duration control.
+- Position.
+- Scale.
+- Rotation.
+- Opacity.
+- Keyframes.
+- Easing.
+
+Use Remotion, browser animation technologies or an appropriate rendering system.
+
+Distinguish between actual 3D rendering, 3D-style visual effects and 2D animation.
+
+---
+
+# 13. VISUAL EFFECTS AND TRANSITIONS LIBRARY
+
+Build a searchable effects library.
+
+Categories:
+
+CINEMATIC:
+- Film grain.
+- Vignette.
+- Cinematic glow.
+- Light leaks.
+- Colour grading.
+- Lens effects.
+
+DYNAMIC:
+- Camera shake.
+- Zoom.
+- Motion blur.
+- Speed effects.
+- Glitch.
+- Flash.
+
+CREATIVE:
+- Particles.
+- Animated overlays.
+- Neon effects.
+- Blur.
+- Distortion.
+- Animated gradients.
+
+TRANSITIONS:
+- Crossfade.
+- Zoom.
+- Slide.
+- Wipe.
+- Blur.
+- Glitch.
+- Light transitions.
+- Custom transitions.
+
+Allow the AI to select and apply effects based on the prompt.
+
+Allow users to browse and manually adjust available effects.
+
+---
+
+# 14. AI AUDIO EDITOR
+
+Create a separate audio editing module.
+
+Features:
+- Audio upload.
+- Audio preview.
+- Waveform.
+- Trim.
+- Split.
+- Merge.
+- Volume control.
+- Fade in.
+- Fade out.
+- Noise reduction.
+- Voice enhancement.
+- Background music.
+- Sound effects.
+- Voiceover.
+- Audio mixing.
+- Synchronisation.
+
+Prompt examples:
+
+"Remove background noise."
+
+"Make the voice clearer."
+
+"Add dramatic background music."
+
+"Reduce the music when someone speaks."
+
+"Add a cinematic impact sound at the beginning."
+
+Support MP3, WAV and other suitable formats.
+
+Use actual audio processing integrations for advanced features.
+
+---
+
+# 15. AI DESIGN STUDIO
+
+Build a professional graphic design module.
+
+Support:
+
+- YouTube thumbnails.
+- Instagram posts.
+- Instagram stories.
+- Posters.
+- Banners.
+- Advertisements.
+- Product graphics.
+- Promotional designs.
+- Event posters.
+- Presentation graphics.
+
+Allow users to create designs through prompts.
+
+Example:
+
+"Create a premium black and electric-blue technology event poster with bold typography and futuristic visual elements."
+
+Include:
+- Text editing.
+- Font selection.
+- Image placement.
+- Shape tools.
+- Layer management.
+- Colour selection.
+- Alignment.
+- Resizing.
+- Aspect ratios.
+- Export.
+
+Use image-generation integrations where needed.
+
+---
+
+# 16. MIXED-MEDIA CREATIVE PROJECTS
+
+Allow users to combine:
+
+- Multiple videos.
+- Multiple images.
+- Text.
+- Animated graphics.
+- Audio.
+- Voiceovers.
+- Effects.
+- Transitions.
+- Logos.
+- Backgrounds.
+
+Example:
+
+A user uploads:
+- Five product photographs.
+- Two video clips.
+- One logo.
+- One music file.
+
+They enter:
+
+"Create a 30-second premium product advertisement. Use the images and footage, add animated product titles, cinematic transitions, smooth zoom effects, motion graphics, background music and professional colour grading."
+
+The system should:
+
+1. Identify the uploaded media.
+2. Understand the desired output.
+3. Generate a storyboard or editing plan.
+4. Arrange assets.
+5. Apply supported operations.
+6. Generate a preview.
+7. Allow refinements.
+8. Export the completed project.
+
+The resulting project must remain editable.
+
+---
+
+# 17. STORYBOARD AND SCENE PLANNER
+
+Build an optional AI storyboard generator.
+
+For video projects, users should be able to ask:
+
+"Create a cinematic 30-second advertisement."
+
+The AI can generate:
+
+- Scene descriptions.
+- Scene sequence.
+- Suggested duration.
+- Text overlays.
+- Motion graphics.
+- Transitions.
+- Audio suggestions.
+- Visual style.
+
+Show the storyboard before rendering.
+
+Allow users to modify individual scenes through prompts.
+
+The storyboard must connect to the actual editing timeline.
+
+---
+
+# 18. AI MODEL INTEGRATION
+
+Use Gemini as the main intelligence layer.
+
+Gemini responsibilities:
+
+- Understand user prompts.
+- Interpret editing requirements.
+- Generate structured editing plans.
+- Analyse media where supported.
+- Suggest effects.
+- Create storyboards.
+- Maintain project context.
+- Generate editing instructions.
+- Explain unsupported operations.
+
+Do not assume Gemini alone can execute every editing operation.
+
+Build a modular provider system.
+
+Possible integration categories:
+
+IMAGE:
+- Gemini-compatible image generation and editing models.
+- Other configured image editing providers.
+
+VIDEO:
+- Generative video providers.
+- Video transformation providers.
+- FFmpeg processing.
+
+AUDIO:
+- Audio enhancement providers.
+- Speech and voice processing providers.
+- FFmpeg audio processing.
+
+MOTION:
+- Remotion.
+- CSS and Canvas animation.
+- WebGL or Three.js for suitable 3D workflows.
+
+Do not hardcode obsolete model names.
+
+Read model availability and capabilities from configuration where possible.
+
+Keep API keys server-side.
+
+Build provider adapters so services can be replaced without rewriting the application.
+
+If an API key is missing, display a clear integration setup message.
+
+Never expose private API credentials in frontend code.
+
+---
+
+# 19. EDITING HISTORY AND VERSION CONTROL
+
+Every editing operation should be recorded.
+
+Store:
+- Operation ID.
+- Prompt.
+- Target asset.
+- Parameters.
+- Timestamp.
+- Execution status.
+- Resulting asset.
+- Error details.
+
+Features:
+
+- Undo.
+- Redo.
+- Version history.
+- Restore.
+- Compare versions.
+- Duplicate project.
+- Rename project.
+- Delete project.
+- Save project.
+
+Use non-destructive editing wherever practical.
+
+The original media must remain recoverable.
+
+---
+
+# 20. EXPORT CENTRE
+
+Create a complete export system.
+
+VIDEO:
+- MP4.
+- 720p.
+- 1080p.
+- 4K where supported.
+- 16:9.
+- 9:16.
+- 1:1.
+- 4:5.
+- Custom resolution.
+
+IMAGE:
+- PNG.
+- JPG.
+- WebP.
+
+AUDIO:
+- MP3.
+- WAV where supported.
+
+Show:
+- Export settings.
+- Resolution.
+- Aspect ratio.
+- Frame rate.
+- Duration.
+- File size.
+- Rendering progress.
+- Completion status.
+- Download.
+
+Export must generate an actual output file.
+
+Never display a fake download link.
+
+---
+
+# 21. USER AUTHENTICATION AND ACCOUNTS
+
+Create a user account architecture.
+
+Include:
+
+- Sign up.
+- Login.
+- Logout.
+- User profile.
+- Password recovery.
+- Project library.
+- Saved media.
+- Editing history.
+- Usage information.
+
+Use secure authentication.
+
+For initial development, allow a clearly labelled local prototype mode if cloud authentication has not been configured.
+
+Do not pretend that local prototype accounts are secure production authentication.
+
+---
+
+# 22. PROJECT STORAGE AND MEDIA MANAGEMENT
+
+Build a media library and project storage architecture.
+
+Each project should contain:
+
+- Project metadata.
+- Original media references.
+- Editing operations.
+- Timeline data.
+- Generated assets.
+- Preview information.
+- Export information.
+- Version history.
+
+Use IndexedDB for suitable local prototypes.
+
+Design secure server-side storage for production.
+
+Include:
+- Storage quotas.
+- Upload validation.
+- Temporary asset cleanup.
+- File management.
+- Data deletion.
+- Project backup strategy.
+- Error recovery.
+
+Do not use browser localStorage for large media files.
+
+---
+
+# 23. SUBSCRIPTION AND MONETISATION ARCHITECTURE
+
+Design the product to support a future SaaS business model.
+
+FREE:
+- Basic editing operations.
+- Limited projects.
+- Basic image and video editing.
+- Standard exports.
+
+PRO:
+- More editing operations.
+- Advanced effects.
+- Additional export options.
+- More storage.
+- Premium integrations.
+
+CREATOR:
+- Advanced motion graphics.
+- More advanced generative features.
+- Higher processing limits.
+
+TEAM:
+- Shared projects.
+- Collaboration.
+- Team asset libraries.
+- Shared workspaces.
+
+Do not activate paid billing without actual payment integration.
+
+Build subscription architecture as a future-ready module.
+
+Do not advertise unlimited AI editing if the underlying providers have usage limits.
+
+---
+
+# 24. SECURITY AND PRIVACY
+
+Implement:
+
+- Secure file validation.
+- Server-side API key protection.
+- User access controls.
+- Project ownership validation.
+- Upload restrictions.
+- Secure session management.
+- Safe file handling.
+- Data deletion.
+- Clear privacy information.
+
+Uploaded media must not become publicly accessible by default.
+
+Do not use customer media for model training unless there is explicit, informed permission and the provider's terms support it.
+
+---
+
+# 25. USER EXPERIENCE AND DESIGN DETAILS
+
+The main editor should have four primary zones.
+
+LEFT SIDEBAR:
+- Navigation.
+- Media.
+- Effects.
+- Transitions.
+- Text.
+- Graphics.
+- Audio.
+- Templates.
+
+CENTRE WORKSPACE:
+- Image canvas or video preview.
+- Playback controls.
+- Selection tools.
+- Preview scaling.
+
+RIGHT PANEL:
+- AI assistant.
+- Prompt input.
+- Editing instructions.
+- Selected asset properties.
+- Operation settings.
+
+BOTTOM:
+- Multitrack timeline for video and mixed-media projects.
+
+For image-only projects, use a dedicated canvas workspace instead of forcing a video timeline.
+
+Provide a clear mode switch between:
+- Video.
+- Image.
+- Audio.
+- Mixed Media.
+
+Make the interface polished, consistent and responsive.
+
+---
+
+# 26. DEMONSTRATION PROJECTS
+
+Include clearly labelled sample projects.
+
+Create:
+1. Cinematic video advertisement demo.
+2. Product photo enhancement demo.
+3. Animated logo reveal demo.
+4. Promotional poster demo.
+5. Image-to-video demo.
+
+Use original or properly licensed assets.
+
+Clearly mark demonstration content.
+
+Do not display fake AI results as actual completed edits.
+
+---
+
+# 27. TECHNICAL STACK
+
+Recommended architecture:
+
+FRONTEND:
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Modern component architecture.
+
+AI:
+- Gemini API.
+- Structured output.
+- Provider adapters.
+
+VIDEO:
+- FFmpeg.
+- Remotion.
+- Appropriate rendering workers.
+
+IMAGE:
+- Canvas APIs.
+- Image processing libraries.
+- Generative image model integrations.
+
+AUDIO:
+- FFmpeg.
+- Web Audio API.
+- Configured audio processing services.
+
+MOTION:
+- Remotion.
+- CSS animations.
+- Canvas.
+- Three.js where appropriate.
+
+STORAGE:
+- IndexedDB for local prototypes.
+- Secure object storage for production.
+
+BACKEND:
+- Node.js or an equivalent server architecture.
+- Secure API endpoints.
+- Background rendering jobs.
+- Project persistence.
+- Job status tracking.
+
+Use appropriate libraries compatible with the deployment environment.
+
+Do not attempt heavy processing on the main browser thread.
+
+Design the system so intensive rendering can be handled by server-side workers.
+
+---
+
+# 28. REAL FUNCTIONALITY REQUIREMENTS
+
+This is extremely important.
+
+Do not build a fake application.
+
+The following must work in the initial version:
+
+1. Dashboard navigation.
+2. New project creation.
+3. Image upload.
+4. Video upload.
+5. Audio upload.
+6. Media preview.
+7. Prompt submission.
+8. Gemini prompt interpretation.
+9. Structured editing plan generation.
+10. Supported real editing operations.
+11. Updated preview.
+12. Project saving.
+13. Editing history.
+14. Undo and redo for supported operations.
+15. Real export.
+
+If a feature requires a service that is not configured, show an integration requirement instead of pretending it works.
+
+Provide meaningful error handling.
+
+Show processing status.
+
+Preserve user work when processing fails.
+
+---
+
+# 29. DEVELOPMENT PHASES
+
+Build the application in carefully ordered phases.
+
+PHASE 1 — WORKING FOUNDATION
+
+- Complete application shell.
+- Dashboard.
+- Project management.
+- Universal media uploader.
+- Image preview.
+- Video preview.
+- AI assistant.
+- Gemini integration.
+- Structured editing plans.
+- Basic real image operations.
+- Basic real video operations.
+- Preview and export.
+
+PHASE 2 — PROFESSIONAL EDITING
+
+- Video timeline.
+- Multitrack support.
+- Advanced video effects.
+- Transitions.
+- Animated titles.
+- Motion graphics.
+- Audio processing.
+- Editing history.
+
+PHASE 3 — GENERATIVE CREATIVE FEATURES
+
+- Advanced image editing.
+- Background replacement.
+- Object editing.
+- Image-to-video.
+- Generative video integration.
+- Advanced motion graphics.
+- AI storyboard.
+
+PHASE 4 — COMPLETE SAAS PLATFORM
+
+- Cloud storage.
+- Secure user accounts.
+- Project synchronisation.
+- Subscription architecture.
+- Usage management.
+- Collaboration.
+- Team workspaces.
+- Advanced rendering infrastructure.
+
+Do not skip foundational functionality to build decorative advanced features.
+
+---
+
+# 30. FINAL DELIVERY REQUIREMENT
+
+Build the complete first working version of NUBLIX AI STUDIO.
+
+The first successful user journey must be:
+
+1. User opens NUBLIX AI STUDIO.
+2. Creates a new project.
+3. Uploads an image, video or both.
+4. Enters a natural-language editing prompt.
+5. AI understands the requested changes.
+6. AI generates a structured editing plan.
+7. The editing engine applies supported operations.
+8. User sees the actual edited result.
+9. User provides follow-up prompts.
+10. The project updates without losing previous work.
+11. User exports the actual result.
+
+The first version must prioritise working image and video workflows.
+
+Do not deliver only a landing page.
+
+Do not deliver only a chatbot.
+
+Do not deliver only static mockups.
+
+Do not fake AI processing.
+
+Do not fake image editing.
+
+Do not fake video rendering.
+
+If a feature cannot work without an external service, build the integration interface and clearly identify the configuration needed.
+
+Write clean, maintainable, modular code.
+
+Make the interface look and feel like a professional global creative software product.
+
+FINAL PRODUCT PRINCIPLE:
+
+**UPLOAD ANY MEDIA. DESCRIBE ANY EDIT. LET NUBLIX AI STUDIO CREATE IT.**
